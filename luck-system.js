@@ -27,7 +27,7 @@ Hooks.on("ready", async () => {
     if (!game.user.isGM) return;
 
     // Log version information for debugging
-    console.log(`${MODULE_ID} | Module initialized`);
+    console.log(`${MODULE_ID} | Module initialized v${MODULE_VERSION}`);
     console.log(`${MODULE_ID} | Foundry VTT version: ${game.version}`);
     console.log(`${MODULE_ID} | D&D 5e system version: ${game.system.version}`);
     console.log(`${MODULE_ID} | Initializing flags if necessary.`);
